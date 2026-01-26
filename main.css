@@ -8,7 +8,9 @@
     font-weight:bold;
 
 }
-
+.image {
+    padding-top:50px;
+}
 .button:hover {
     background-color:#0056b3;
 }
